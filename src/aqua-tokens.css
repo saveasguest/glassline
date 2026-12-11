@@ -1,0 +1,28 @@
+:root {
+  --aqua-obsidian: #10131c;
+  --aqua-smoke: #343f50;
+  --aqua-chrome: #c5d4e5;
+  --aqua-ice: #c2f5ff;
+  --aqua-iris: #bba9f3;
+  --aqua-pearl: #f3f7fa;
+  --aqua-ink: #e9eef8;
+  --aqua-muted: #a5b0c2;
+  --aqua-edge: #424b5b;
+  --aqua-well: #151a24;
+  --aqua-metal: linear-gradient(
+    165deg,
+    #e2fafb,
+    #bedde4 38%,
+    #aec4d4 75%,
+    #ddd9f0
+  );
+  --aqua-smoked: linear-gradient(130deg, #303946f0, #222936f2);
+  --aqua-highlight: inset 0 1px #effaff25;
+  --aqua-quick: 110ms;
+  --aqua-settle: 185ms;
+  --aqua-ease: cubic-bezier(0.2, 0.75, 0.22, 1);
+  --aqua-icon: url("/assets/glass/generated/stack.webp");
+  --aqua-knob: var(--glass-glint);
+  --aqua-dock-material: var(--glass-selected);
+  --aqua-sculpture: var(--glass-hero);
+}

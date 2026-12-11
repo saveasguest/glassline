@@ -1,0 +1,54 @@
+/* Optional local materials for modal surfaces. */
+.dialog {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(135deg, #2d3c48f5, #212734fa 58%, #2e3043fa);
+  box-shadow:
+    inset 0 1px #e6f4ff30,
+    0 18px 60px #050a1388;
+}
+.dialog:after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 125px;
+  height: 42px;
+  background: var(--glass-modal) top right/cover no-repeat;
+  opacity: 0.4;
+}
+.dialog input,
+.dialog textarea,
+.dialog select {
+  background: #141a23;
+  color: #e8edf6;
+  border-color: #525e71;
+}
+.aqua-workspace[data-ornaments="off"] {
+  --glass-modal: none;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .backdrop {
+    backdrop-filter: none;
+    background: #0b111be8;
+  }
+  .dialog {
+    background: #232a36;
+  }
+}
+@media (forced-colors: active) {
+  .dialog:after,
+  .film-knob {
+    display: none;
+  }
+  .scrub-line input {
+    appearance: auto;
+  }
+  .mode-dock button[aria-pressed="true"],
+  .nav-item[aria-current="page"],
+  .frames button[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+  }
+}

@@ -1,0 +1,9 @@
+/* Local ornament registry. Use none to turn off an individual layer. */
+:root {
+  --glass-hero: url("/assets/glass/hero-ribbon.webp");
+  --glass-timeline: url("/assets/glass/refraction.svg");
+  --glass-empty: url("/assets/glass/lens.svg");
+  --glass-modal: url("/assets/glass/refraction.svg");
+  --glass-selected: url("/assets/glass/edge.svg");
+  --glass-glint: url("/assets/glass/glint.svg");
+}
