@@ -2,6 +2,8 @@
 
 A local-first editing workspace for reviewing frontend changes across Git revisions. Follow a route through the commit filmstrip, compare its actual captures, focus a changed region, and export the evidence for a coding agent. The review happens on your machine and requires no account or paid service.
 
+[Watch “Spot the Bug” · 22 seconds](https://github.com/saveasguest/glassline/releases/download/v2.1.0/GLASSLINE-Spot-the-Bug.mp4) · [Get the release](https://github.com/saveasguest/glassline/releases/tag/v2.1.0)
+
 ## Try the demo
 
 Download [the offline demo from GitHub Releases](https://github.com/saveasguest/glassline/releases/tag/v2.1.0), then open the standalone HTML in a modern browser. The four-route Forma Supply project, screenshots, diff metadata and artwork are embedded. The offline edition supports scrub, replay, inspection and ZIP export. Repository capture runs in the locally served edition.
