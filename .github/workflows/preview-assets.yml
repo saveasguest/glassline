@@ -1,0 +1,20 @@
+name: Verify and attach the GLASSLINE preview
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify assets and attach to the preview
+        working-directory: distribution
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          unzip -jo GLASSLINE-2.1.0-preview.zip release/launch/GLASSLINE-Spot-the-Bug.mp4 release/v2.1/GLASSLINE-V2.1.html release/v2.1/product-agent-review.zip
+          sha256sum --check SHA256SUMS
+          gh release upload v2.1.0 GLASSLINE-2.1.0-preview.zip GLASSLINE-Spot-the-Bug.mp4 GLASSLINE-V2.1.html product-agent-review.zip SHA256SUMS --clobber
